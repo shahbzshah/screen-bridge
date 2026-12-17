@@ -1,0 +1,9 @@
+{
+  "ziggy_token": "REPLACE_WITH_64_HEX_CHARS_GENERATED_BY_install.ps1",
+  "owner_token": "REPLACE_WITH_64_HEX_CHARS_GENERATED_BY_install.ps1",
+  "host": "127.0.0.1",
+  "port": 8765,
+  "control_minutes": 15,
+  "cooldown_s": 60,
+  "allow_local_test_control": false
+}

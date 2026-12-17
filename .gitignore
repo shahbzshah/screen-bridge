@@ -1,0 +1,23 @@
+# runtime / local artifacts
+logs/
+tests/_artifacts/
+__pycache__/
+*.pyc
+*.tmp
+
+# Android build output & secrets (keystore lives outside the repo)
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.keystore
+*.jks
+*.apk
+
+# installer build output
+dist/
+
+# portable build output
+build/
+*.exe
+config.json
